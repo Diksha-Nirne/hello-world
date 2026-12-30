@@ -8,7 +8,9 @@ This is my first repository as an Engineering student interested in Software Dev
 ## Objectives
 <br>
 - Learn Git and GitHub fundamentals.
+<br>
 - Understand version control.
+<br>
 - Practice repository mmanagement.
 
 ## Author

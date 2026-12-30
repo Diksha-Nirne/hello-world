@@ -1,15 +1,16 @@
 # Hello-World
 A beginner repository created to learn Git and GitHub.
 
-About
+## About
+<br>
 This is my first repository as an Engineering student interested in Software Development.
 
-Objectives
+## Objectives
 <br>
-. Learn Git and GitHub fundamentals.
-. Understand version control.
-. Practice repository mmanagement.
+- Learn Git and GitHub fundamentals.
+- Understand version control.
+- Practice repository mmanagement.
 
-Author
+## Author
 <br>
 Diksha Nirne
